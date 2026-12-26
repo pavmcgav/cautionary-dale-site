@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cautionary Dale: true money stories, acted by puppets</title>
+<meta name="description" content="Short animated films about real money disasters, acted by two puppets in a miniature world. Every story has one expensive mistake in it. Dale is the warning.">
+<link rel="canonical" href="https://cautionarydale.com/">
+<meta name="theme-color" content="#f4583c">
+<link rel="icon" href="/assets/icon-32.png" sizes="32x32">
+<link rel="icon" href="/assets/icon-96.png" sizes="96x96">
+<link rel="apple-touch-icon" href="/assets/icon-180.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Cautionary Dale">
+<meta property="og:title" content="Cautionary Dale">
+<meta property="og:description" content="True money stories. Dale is the warning.">
+<meta property="og:url" content="https://cautionarydale.com/">
+<meta property="og:image" content="https://cautionarydale.com/assets/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="/assets/anton-400.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"Organization","@id":"https://cautionarydale.com/#org","name":"Cautionary Dale","url":"https://cautionarydale.com/","logo":"https://cautionarydale.com/assets/icon-180.png","slogan":"True money stories. Dale is the warning.","sameAs":["https://www.youtube.com/@cautionarydale"]},
+{"@type":"WebSite","@id":"https://cautionarydale.com/#site","name":"Cautionary Dale","url":"https://cautionarydale.com/","inLanguage":"en","publisher":{"@id":"https://cautionarydale.com/#org"}}]}
+</script>
+<style>
+@font-face{font-family:Anton;src:url(/assets/anton-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Barlow;src:url(/assets/barlow-500.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:Barlow;src:url(/assets/barlow-700.woff2) format("woff2");font-weight:700;font-display:swap}
+:root{--red:#f4583c;--deep:#d8432a;--sign:#ffcd00;--ink:#141210;--sign-font:Anton,Impact,"Arial Narrow Bold",sans-serif;--text:Barlow,"Helvetica Neue",Arial,sans-serif}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--red);color:var(--ink);font:500 1.1875rem/1.5 var(--text)}
+img{display:block;width:100%;height:auto}
+.hero{position:relative;background:var(--red);overflow:hidden}
+.hero img{aspect-ratio:16/9;max-height:88vh;object-fit:cover;object-position:50% 62%}
+/* caution tape across the picture's lower edge: they stand behind it */
+.tape{position:relative;height:clamp(1.5rem,2.6vw,2.4rem);margin-top:calc(-1 * clamp(1.5rem,2.6vw,2.4rem));background:repeating-linear-gradient(-45deg,var(--ink) 0 1.5rem,var(--sign) 1.5rem 3rem);border-block:.2rem solid var(--ink);box-shadow:0 .35rem .9rem rgb(90 20 5 / .35)}
+.words{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip-path:inset(50%)}
+/* a road sign: yellow plate, black line set in from the edge */
+.sign{position:relative;background:var(--sign);border-radius:1.5rem;padding:clamp(1.9rem,4.5vw,3.4rem) clamp(1.5rem,5vw,3.75rem);box-shadow:0 .6rem 1.6rem rgb(90 20 5 / .32)}
+.sign::before{content:"";position:absolute;inset:.6rem;border:.3rem solid var(--ink);border-radius:1.05rem;pointer-events:none}
+main,footer{padding:0 max(1rem,env(safe-area-inset-right,0px)) 0 max(1rem,env(safe-area-inset-left,0px))}
+main{padding-top:clamp(2rem,4vw,3.25rem)}
+.about{max-width:62rem;margin:0 auto}
+h1,h2,.go{font-family:var(--sign-font);font-weight:400;text-transform:uppercase;line-height:1.08;margin:0;letter-spacing:.005em}
+.facts{display:grid;gap:1.75rem clamp(1.5rem,4vw,3rem);grid-template-columns:repeat(3,1fr);margin:0;padding:0;list-style:none}
+.facts li{min-width:0}
+.facts h2{font-size:clamp(1.55rem,2.5vw,2rem);text-wrap:balance}
+.facts p{margin:.5rem 0 0}
+.watch{display:flex;flex-wrap:wrap;gap:1rem 1.5rem;align-items:center;margin-top:2.25rem;padding-top:2rem;border-top:.3rem solid var(--ink)}
+.go{display:inline-block;background:var(--ink);color:var(--sign);font-size:1.5rem;padding:.8rem 1.6rem .85rem;border-radius:.6rem;text-decoration:none;transition:transform .15s ease}
+.go:hover{transform:rotate(-1.5deg) scale(1.02)}
+.go:focus-visible{outline:.25rem solid #fff;outline-offset:.2rem}
+.watch p{margin:0;flex:1 1 16rem;min-width:0}
+footer{padding-block:2.25rem 2.5rem;font-size:1rem}
+footer p{max-width:62rem;margin:0 auto}
+@media (max-width:46rem){
+ .hero img{aspect-ratio:1;max-height:none;object-position:50% 50%}
+ .words{position:relative;width:auto;height:auto;margin:-3.3rem 1rem 0;overflow:visible;clip-path:none;z-index:1;text-align:center}
+ main{padding-top:1.5rem}
+ .words .plate{display:inline-block;background:var(--sign);border-radius:.8rem;padding:.95rem 1.5rem 1rem;position:relative;transform:rotate(-2deg);box-shadow:0 .45rem 1.1rem rgb(90 20 5 / .38);font-size:clamp(1.9rem,9.6vw,2.7rem);white-space:nowrap}
+ .words .plate::before{content:"";position:absolute;inset:.32rem;border:.2rem solid var(--ink);border-radius:.55rem}
+ .words p{margin:1rem 0 0;font:400 1.5rem/1.2 var(--sign-font);color:#fff;text-shadow:0 0 .12em var(--ink),0 .06em .1em var(--ink),0 0 .3em rgb(20 18 16 / .55)}
+ .facts{grid-template-columns:1fr}
+ .go{width:100%;text-align:center}
+}
+@media (prefers-reduced-motion:reduce){.go{transition:none}.go:hover{transform:none}}
+</style>
+</head>
+<body>
+<header>
+<div class="hero">
+ <picture>
+  <source media="(max-width: 46rem)" srcset="/assets/dale-800.webp" width="800" height="800">
+  <img src="/assets/dale-wide-2000.webp" srcset="/assets/dale-wide-1280.webp 1280w, /assets/dale-wide-2000.webp 2000w" sizes="100vw" width="2000" height="1125" fetchpriority="high" alt="Two puppets in front of a red wall. The one in an orange scarf holds a mitten to his mouth in panic. Next to him Dale, in a striped sweater and a sailor's cap, beams in front of a yellow warning sign.">
+ </picture>
+</div>
+<div class="tape" aria-hidden="true"></div>
+ <div class="words">
+  <h1 class="plate">Cautionary Dale</h1>
+  <p>True money stories.<br>Dale is the warning.</p>
+ </div>
+</header>
+<main>
+ <section class="sign about" aria-label="What this is">
+  <ul class="facts">
+   <li><h2>The money is real</h2><p>Every film is built on a true case or real numbers. The sources are listed under each one.</p></li>
+   <li><h2>You and Dale are invented</h2><p>You’re the nervous one in the orange scarf. Dale is your best friend. He means well.</p></li>
+   <li><h2>One expensive mistake</h2><p>There’s one in every story. Sometimes it’s Dale’s, sometimes it’s yours, sometimes a whole company’s.</p></li>
+  </ul>
+  <div class="watch">
+   <a class="go" href="https://www.youtube.com/@cautionarydale">Watch on YouTube</a>
+   <p>Short animated films, a few minutes each, set in a miniature world.</p>
+  </div>
+ </section>
+</main>
+<footer>
+ <p>Education and entertainment, not financial advice. © 2026 Cautionary Dale</p>
+</footer>
+</body>
+</html>
